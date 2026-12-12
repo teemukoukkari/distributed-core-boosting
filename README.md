@@ -18,7 +18,8 @@ Solver source code, benchmark lists, configurations, solver logs and results for
 ├── **benchmarks/** — Instance lists, MSE 2026 cost tables, the reference costs used for scoring, and the script that drew the sample  
 ├── **scripts/analyze.py** — Analyzes the logs of one run  
 ├── **results/** — One `<run>.csv` per run of the experiments, with one row per instance  
-└── **logs/** — One `<run>.tar.xz` per run with the solver log of every instance  
+├── **logs/** — One `<run>.tar.xz` per run with the solver log of every instance  
+└── **supplement.pdf** — Supplementary material of the paper: detailed pseudocodes of core-guided and solution-improving search  
 
 ## Building Mallob
 With MPI, CMake, a Rust toolchain (cargo), curl and unzip installed, run from the repository root:
